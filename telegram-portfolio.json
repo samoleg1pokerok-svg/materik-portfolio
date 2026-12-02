@@ -1654,12 +1654,13 @@
       "media_type": "video",
       "duration_seconds": 37,
       "telegram_url": "https://t.me/MaterikAI/137/138",
-      "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_verified": true,
+      "link_status": "confirmed_opened_from_second_telegram_account_by_user",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сотрудник года",
       "portfolio_url": "https://materik-ai.ru/portfolio/sotrudnik-goda/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "link_verification_note": "User confirmed the video opens from another Telegram account on 2026-12-02."
     },
     {
       "message_id": 139,
