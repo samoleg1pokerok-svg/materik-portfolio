@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 99,
-    "needs_review": 9,
+    "mapped": 105,
+    "needs_review": 3,
     "video": 67,
     "photo": 41
   },
@@ -448,7 +448,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 45,
@@ -461,7 +466,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 46,
@@ -474,7 +484,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 47,
@@ -487,7 +502,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 48,
@@ -500,7 +520,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 49,
@@ -513,7 +538,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "AirPods",
+      "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
+      "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false
     },
     {
       "message_id": 50,
