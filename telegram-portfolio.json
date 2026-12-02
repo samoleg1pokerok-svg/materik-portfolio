@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 105,
-    "needs_review": 3,
+    "mapped": 106,
+    "needs_review": 2,
     "video": 67,
     "photo": 41
   },
@@ -1291,7 +1291,14 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "identified_standalone",
+      "portfolio_title": "Действующий демобот по подбору напитков",
+      "category": "Боты и автоматизация",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false,
+      "website_status": "needs_adding",
+      "portfolio_url": null,
+      "mapping_note": "User confirms active demo bot, not yet published on site; add to website Automation section after collecting demo details."
     },
     {
       "message_id": 107,
