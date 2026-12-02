@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 98,
-    "needs_review": 10,
+    "mapped": 99,
+    "needs_review": 9,
     "video": 67,
     "photo": 41
   },
@@ -387,7 +387,10 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "identified_standalone",
+      "recommended_for_replies": false,
+      "exclude_from_replies": true,
+      "exclusion_reason": "Ранняя работа; пользователь просит исключить из откликов."
     },
     {
       "message_id": 41,
