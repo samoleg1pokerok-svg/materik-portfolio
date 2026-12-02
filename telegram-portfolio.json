@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 97,
-    "needs_review": 11,
+    "mapped": 98,
+    "needs_review": 10,
     "video": 67,
     "photo": 41
   },
@@ -219,7 +219,12 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "matched_user_confirmed",
+      "portfolio_title": "Качок чихуа и кость",
+      "portfolio_url": "https://materik-ai.ru/portfolio/kachok-chihua-i-kost/",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false,
+      "mapping_note": "User confirmed same video exists in site portfolio at #kachok-chihua-i-kost"
     },
     {
       "message_id": 27,
