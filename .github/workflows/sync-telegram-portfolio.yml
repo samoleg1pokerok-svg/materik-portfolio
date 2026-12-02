@@ -1,0 +1,112 @@
+name: Sync MATERIK Telegram portfolio
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/sync-telegram-portfolio.yml"
+      - "scripts/sync_telegram_portfolio.py"
+  workflow_dispatch:
+  schedule:
+    - cron: "37 * * * *"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: sync-materik-telegram-portfolio
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check 11-hour interval
+        id: due
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT_CONFIGURED: ${{ secrets.TELEGRAM_PORTFOLIO_BOT_TOKEN != '' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from datetime import datetime, timedelta, timezone
+
+          def output(due):
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write("due=" + str(due).lower() + "\n")
+
+          event = os.environ["GITHUB_EVENT_NAME"]
+          if event == "push":
+              print("Code update: self-test only.")
+              output(False)
+              raise SystemExit(0)
+
+          if os.environ.get("BOT_CONFIGURED") != "true":
+              print("Set TELEGRAM_PORTFOLIO_BOT_TOKEN before enabling sync.")
+              output(False)
+              if event == "workflow_dispatch":
+                  raise SystemExit(1)
+              raise SystemExit(0)
+
+          if event == "workflow_dispatch":
+              print("Manual sync requested.")
+              output(True)
+              raise SystemExit(0)
+
+          def get(path):
+              req = urllib.request.Request(
+                  os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"] + path,
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                           "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  return json.load(response)
+
+          def parse(s):
+              return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+          def hour(dt):
+              return dt.replace(minute=0, second=0, microsecond=0)
+
+          now = datetime.now(timezone.utc)
+          runs = get("/actions/workflows/sync-telegram-portfolio.yml/runs?status=completed&per_page=50")["workflow_runs"]
+          last = None
+          for run in runs:
+              if str(run["id"]) == os.environ["GITHUB_RUN_ID"]:
+                  continue
+              if run["event"] == "push":
+                  continue
+              if parse(run["created_at"]) < now - timedelta(hours=25):
+                  break
+              jobs = get("/actions/runs/" + str(run["id"]) + "/jobs?per_page=100")["jobs"]
+              for job in jobs:
+                  for step in job.get("steps", []):
+                      if step.get("name") == "Poll Telegram and push catalog" and step.get("conclusion") == "success":
+                          started = step.get("started_at") or job.get("started_at")
+                          if started:
+                              stamp = parse(started)
+                              last = stamp if last is None else max(last, stamp)
+              if last is not None:
+                  break
+          due = last is None or hour(now) - hour(last) >= timedelta(hours=11)
+          print("Last successful Telegram poll:", last, "; due:", due)
+          output(due)
+          PY
+
+      - name: Checkout repository
+        if: steps.due.outputs.due == 'true' || github.event_name == 'push'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Test collector without Telegram
+        if: steps.due.outputs.due == 'true' || github.event_name == 'push'
+        run: python3 scripts/sync_telegram_portfolio.py --self-test
+
+      - name: Poll Telegram and push catalog
+        if: steps.due.outputs.due == 'true'
+        env:
+          TELEGRAM_PORTFOLIO_BOT_TOKEN: ${{ secrets.TELEGRAM_PORTFOLIO_BOT_TOKEN }}
+        run: python3 scripts/sync_telegram_portfolio.py
