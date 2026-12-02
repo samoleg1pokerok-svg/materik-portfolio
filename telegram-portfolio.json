@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 106,
-    "needs_review": 2,
+    "mapped": 107,
+    "needs_review": 1,
     "video": 67,
     "photo": 41
   },
@@ -1311,7 +1311,14 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "identified_standalone",
+      "portfolio_title": "Демобот клиники пластической медицины",
+      "category": "Боты и автоматизация",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false,
+      "website_status": "needs_adding",
+      "portfolio_url": null,
+      "mapping_note": "User confirms retain and add to website in Bots and Automation; demo status not independently checked."
     },
     {
       "message_id": 108,
