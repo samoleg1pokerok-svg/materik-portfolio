@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 107,
-    "needs_review": 1,
+    "mapped": 108,
+    "needs_review": 0,
     "video": 67,
     "photo": 41
   },
@@ -1318,7 +1318,10 @@
       "exclude_from_replies": false,
       "website_status": "needs_adding",
       "portfolio_url": null,
-      "mapping_note": "User confirms retain and add to website in Bots and Automation; demo status not independently checked."
+      "mapping_note": "User confirms bot also runs on VK as same solution (message 108). Website should show Telegram/VK implementations of one medical clinic bot.",
+      "related_message_ids": [
+        108
+      ]
     },
     {
       "message_id": 108,
@@ -1331,7 +1334,17 @@
       "link_verified": false,
       "link_status": "generated_from_confirmed_pattern",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "identified_standalone",
+      "portfolio_title": "Демобот медицинской клиники — версия VK",
+      "category": "Боты и автоматизация",
+      "recommended_for_replies": true,
+      "exclude_from_replies": false,
+      "website_status": "needs_adding",
+      "portfolio_url": null,
+      "mapping_note": "User confirms this is the same medical clinic demo bot as message 107, implemented on VK platform. Treat as one underlying project with two platform implementations, not two unrelated bots.",
+      "related_message_ids": [
+        107
+      ]
     },
     {
       "message_id": 109,
