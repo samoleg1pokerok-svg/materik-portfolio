@@ -17,8 +17,8 @@
   },
   "stats": {
     "total": 108,
-    "mapped": 94,
-    "needs_review": 14,
+    "mapped": 95,
+    "needs_review": 13,
     "video": 67,
     "photo": 41
   },
@@ -34,7 +34,11 @@
       "link_verified": false,
       "link_status": "unverified_from_export",
       "source": "Telegram Desktop export 2026-12-02",
-      "mapping_status": "needs_review"
+      "mapping_status": "identified_standalone",
+      "portfolio_title": "Ролик-визитка «Обо мне за 80 секунд»",
+      "recommended_for_replies": false,
+      "exclude_from_replies": true,
+      "exclusion_reason": "Устаревший ролик-визитка длительностью 80 секунд; пользователь просит не предлагать его в откликах."
     },
     {
       "message_id": 14,
