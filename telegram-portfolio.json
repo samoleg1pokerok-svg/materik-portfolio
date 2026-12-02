@@ -4,7 +4,7 @@
   "generated_at": "2026-12-02",
   "website_feed_updated_at": "2026-11-17T08:00:10+00:00",
   "telegram_group": "@MaterikAI",
-  "warning": "Group username and /12/14 and /12/19 links confirmed from user-copied message URLs. Remaining links are generated from topic IDs and message IDs in the export and have not been independently opened. Excluded/archived records must not be suggested in job replies.",
+  "warning": "Short link /110 and topic link /137/138 confirmed by user from second Telegram account. Other shortened links generated, not individually verified. Archived/excluded items must not be suggested.",
   "categories": {
     "12": "AI видео",
     "30": "Виртуальные персонажи",
@@ -30,15 +30,16 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 81,
-      "telegram_url": "https://t.me/MaterikAI/12/13",
+      "telegram_url": "https://t.me/MaterikAI/13",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "portfolio_title": "Ролик-визитка «Обо мне за 80 секунд»",
       "recommended_for_replies": false,
       "exclude_from_replies": true,
-      "exclusion_reason": "Устаревший ролик-визитка длительностью 80 секунд; пользователь просит не предлагать его в откликах."
+      "exclusion_reason": "Устаревший ролик-визитка длительностью 80 секунд; пользователь просит не предлагать его в откликах.",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/13"
     },
     {
       "message_id": 14,
@@ -47,15 +48,16 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/12/14",
-      "link_verified": true,
-      "link_status": "user_confirmed",
+      "telegram_url": "https://t.me/MaterikAI/14",
+      "link_verified": false,
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "portfolio_title": "Реклама товара для грузовиков",
       "recommended_for_replies": false,
       "exclude_from_replies": true,
-      "exclusion_reason": "Ранняя начинающая работа; отсутствует в основном портфолио сайта. Пользователь просит не использовать в откликах."
+      "exclusion_reason": "Ранняя начинающая работа; отсутствует в основном портфолио сайта. Пользователь просит не использовать в откликах.",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/14"
     },
     {
       "message_id": 15,
@@ -64,13 +66,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 10,
-      "telegram_url": "https://t.me/MaterikAI/12/15",
+      "telegram_url": "https://t.me/MaterikAI/15",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Торт от нейросети",
       "portfolio_url": "https://materik-ai.ru/portfolio/tort-ot-neyroseti/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/15"
     },
     {
       "message_id": 16,
@@ -79,13 +82,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 13,
-      "telegram_url": "https://t.me/MaterikAI/12/16",
+      "telegram_url": "https://t.me/MaterikAI/16",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Торт — версия монтажа",
       "portfolio_url": "https://materik-ai.ru/portfolio/tort-versiya-montazha/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/16"
     },
     {
       "message_id": 18,
@@ -94,13 +98,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 5,
-      "telegram_url": "https://t.me/MaterikAI/12/18",
+      "telegram_url": "https://t.me/MaterikAI/18",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Котёнок под дождём",
       "portfolio_url": "https://materik-ai.ru/portfolio/kotenok-pod-dozhdem/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/18"
     },
     {
       "message_id": 19,
@@ -109,14 +114,15 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 14,
-      "telegram_url": "https://t.me/MaterikAI/12/19",
-      "link_verified": true,
-      "link_status": "user_confirmed",
+      "telegram_url": "https://t.me/MaterikAI/19",
+      "link_verified": false,
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "recommended_for_replies": false,
       "exclude_from_replies": true,
-      "exclusion_reason": "Ранняя простая работа; пользователь просит исключить из откликов."
+      "exclusion_reason": "Ранняя простая работа; пользователь просит исключить из откликов.",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/19"
     },
     {
       "message_id": 20,
@@ -125,13 +131,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 49,
-      "telegram_url": "https://t.me/MaterikAI/12/20",
+      "telegram_url": "https://t.me/MaterikAI/20",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Финансовый ролик",
       "portfolio_url": "https://materik-ai.ru/portfolio/finansovyy-rolik/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/20"
     },
     {
       "message_id": 21,
@@ -140,13 +147,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 6,
-      "telegram_url": "https://t.me/MaterikAI/12/21",
+      "telegram_url": "https://t.me/MaterikAI/21",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Обмен очками",
       "portfolio_url": "https://materik-ai.ru/portfolio/obmen-ochkami/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/21"
     },
     {
       "message_id": 22,
@@ -155,13 +163,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 10,
-      "telegram_url": "https://t.me/MaterikAI/12/22",
+      "telegram_url": "https://t.me/MaterikAI/22",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Обмен волосами",
       "portfolio_url": "https://materik-ai.ru/portfolio/hair-exchange/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/22"
     },
     {
       "message_id": 23,
@@ -170,13 +179,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/12/23",
+      "telegram_url": "https://t.me/MaterikAI/23",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Один промпт — три генерации",
       "portfolio_url": "https://materik-ai.ru/portfolio/odin-prompt-tri-generacii/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/23"
     },
     {
       "message_id": 24,
@@ -185,13 +195,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 17,
-      "telegram_url": "https://t.me/MaterikAI/12/24",
+      "telegram_url": "https://t.me/MaterikAI/24",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Один промпт — три генерации",
       "portfolio_url": "https://materik-ai.ru/portfolio/odin-prompt-tri-generacii/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/24"
     },
     {
       "message_id": 25,
@@ -200,13 +211,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 14,
-      "telegram_url": "https://t.me/MaterikAI/12/25",
+      "telegram_url": "https://t.me/MaterikAI/25",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Один промпт — три генерации",
       "portfolio_url": "https://materik-ai.ru/portfolio/odin-prompt-tri-generacii/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/25"
     },
     {
       "message_id": 26,
@@ -215,16 +227,17 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 8,
-      "telegram_url": "https://t.me/MaterikAI/12/26",
+      "telegram_url": "https://t.me/MaterikAI/26",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "Качок чихуа и кость",
       "portfolio_url": "https://materik-ai.ru/portfolio/kachok-chihua-i-kost/",
       "recommended_for_replies": true,
       "exclude_from_replies": false,
-      "mapping_note": "User confirmed same video exists in site portfolio at #kachok-chihua-i-kost"
+      "mapping_note": "User confirmed same video exists in site portfolio at #kachok-chihua-i-kost",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/26"
     },
     {
       "message_id": 27,
@@ -233,13 +246,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 8,
-      "telegram_url": "https://t.me/MaterikAI/12/27",
+      "telegram_url": "https://t.me/MaterikAI/27",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Качок и мастиф",
       "portfolio_url": "https://materik-ai.ru/portfolio/kachok-i-mastif/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/27"
     },
     {
       "message_id": 28,
@@ -248,13 +262,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 16,
-      "telegram_url": "https://t.me/MaterikAI/12/28",
+      "telegram_url": "https://t.me/MaterikAI/28",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Чихуахуа и Мастиф",
       "portfolio_url": "https://materik-ai.ru/portfolio/chihuahua-i-mastif/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/28"
     },
     {
       "message_id": 29,
@@ -263,13 +278,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 4,
-      "telegram_url": "https://t.me/MaterikAI/12/29",
+      "telegram_url": "https://t.me/MaterikAI/29",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "«Вирусный ролик: замена героя через AI»",
       "portfolio_url": "https://materik-ai.ru/portfolio/virusnyy-rolik-zamena-geroya-cherez-ai/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/29"
     },
     {
       "message_id": 31,
@@ -278,13 +294,14 @@
       "topic": "Виртуальные персонажи",
       "media_type": "video",
       "duration_seconds": 34,
-      "telegram_url": "https://t.me/MaterikAI/30/31",
+      "telegram_url": "https://t.me/MaterikAI/31",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Аватар Пушкина",
       "portfolio_url": "https://materik-ai.ru/portfolio/avatar-pushkina/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/30/31"
     },
     {
       "message_id": 33,
@@ -293,13 +310,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 10,
-      "telegram_url": "https://t.me/MaterikAI/32/33",
+      "telegram_url": "https://t.me/MaterikAI/33",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Воин и Дракон",
       "portfolio_url": "https://materik-ai.ru/portfolio/voin-i-drakon/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/33"
     },
     {
       "message_id": 34,
@@ -308,13 +326,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 12,
-      "telegram_url": "https://t.me/MaterikAI/32/34",
+      "telegram_url": "https://t.me/MaterikAI/34",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Волшебник и Дракон",
       "portfolio_url": "https://materik-ai.ru/portfolio/volshebnik-i-drakon/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/34"
     },
     {
       "message_id": 35,
@@ -323,13 +342,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 6,
-      "telegram_url": "https://t.me/MaterikAI/32/35",
+      "telegram_url": "https://t.me/MaterikAI/35",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Кот-качок",
       "portfolio_url": "https://materik-ai.ru/portfolio/kot-kachok/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/35"
     },
     {
       "message_id": 36,
@@ -338,13 +358,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 5,
-      "telegram_url": "https://t.me/MaterikAI/32/36",
+      "telegram_url": "https://t.me/MaterikAI/36",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Пухосос и Висковоз",
       "portfolio_url": "https://materik-ai.ru/portfolio/puhosos-i-viskovoz/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/36"
     },
     {
       "message_id": 37,
@@ -353,13 +374,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 10,
-      "telegram_url": "https://t.me/MaterikAI/32/37",
+      "telegram_url": "https://t.me/MaterikAI/37",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Девушка и робот",
       "portfolio_url": "https://materik-ai.ru/portfolio/devushka-i-robot/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/37"
     },
     {
       "message_id": 38,
@@ -368,13 +390,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 22,
-      "telegram_url": "https://t.me/MaterikAI/32/38",
+      "telegram_url": "https://t.me/MaterikAI/38",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Романтичное фэнтези",
       "portfolio_url": "https://materik-ai.ru/portfolio/romantichnoe-fentezi/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/38"
     },
     {
       "message_id": 40,
@@ -383,14 +406,15 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 8,
-      "telegram_url": "https://t.me/MaterikAI/39/40",
+      "telegram_url": "https://t.me/MaterikAI/40",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "recommended_for_replies": false,
       "exclude_from_replies": true,
-      "exclusion_reason": "Ранняя работа; пользователь просит исключить из откликов."
+      "exclusion_reason": "Ранняя работа; пользователь просит исключить из откликов.",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/40"
     },
     {
       "message_id": 41,
@@ -399,13 +423,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/41",
+      "telegram_url": "https://t.me/MaterikAI/41",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Пульт от чужого мнения",
       "portfolio_url": "https://materik-ai.ru/portfolio/pul-t-ot-chuzhogo-mneniya/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/41"
     },
     {
       "message_id": 42,
@@ -414,13 +439,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/42",
+      "telegram_url": "https://t.me/MaterikAI/42",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Пульт от чужого мнения",
       "portfolio_url": "https://materik-ai.ru/portfolio/pul-t-ot-chuzhogo-mneniya/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/42"
     },
     {
       "message_id": 43,
@@ -429,13 +455,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/43",
+      "telegram_url": "https://t.me/MaterikAI/43",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Пульт от чужого мнения",
       "portfolio_url": "https://materik-ai.ru/portfolio/pul-t-ot-chuzhogo-mneniya/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/43"
     },
     {
       "message_id": 44,
@@ -444,16 +471,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/44",
+      "telegram_url": "https://t.me/MaterikAI/44",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/44"
     },
     {
       "message_id": 45,
@@ -462,16 +490,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/45",
+      "telegram_url": "https://t.me/MaterikAI/45",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/45"
     },
     {
       "message_id": 46,
@@ -480,16 +509,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/46",
+      "telegram_url": "https://t.me/MaterikAI/46",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/46"
     },
     {
       "message_id": 47,
@@ -498,16 +528,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/47",
+      "telegram_url": "https://t.me/MaterikAI/47",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/47"
     },
     {
       "message_id": 48,
@@ -516,16 +547,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/48",
+      "telegram_url": "https://t.me/MaterikAI/48",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/48"
     },
     {
       "message_id": 49,
@@ -534,16 +566,17 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/49",
+      "telegram_url": "https://t.me/MaterikAI/49",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "matched_user_confirmed",
       "portfolio_title": "AirPods",
       "portfolio_url": "https://materik-ai.ru/portfolio/airpods/",
       "mapping_note": "User confirmed this photo series is AirPods case on website (#airpods).",
       "recommended_for_replies": true,
-      "exclude_from_replies": false
+      "exclude_from_replies": false,
+      "telegram_topic_url": "https://t.me/MaterikAI/39/49"
     },
     {
       "message_id": 50,
@@ -552,13 +585,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/50",
+      "telegram_url": "https://t.me/MaterikAI/50",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/50"
     },
     {
       "message_id": 51,
@@ -567,13 +601,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/51",
+      "telegram_url": "https://t.me/MaterikAI/51",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/51"
     },
     {
       "message_id": 52,
@@ -582,13 +617,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/52",
+      "telegram_url": "https://t.me/MaterikAI/52",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/52"
     },
     {
       "message_id": 53,
@@ -597,13 +633,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/53",
+      "telegram_url": "https://t.me/MaterikAI/53",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/53"
     },
     {
       "message_id": 54,
@@ -612,13 +649,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/54",
+      "telegram_url": "https://t.me/MaterikAI/54",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/54"
     },
     {
       "message_id": 55,
@@ -627,13 +665,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/55",
+      "telegram_url": "https://t.me/MaterikAI/55",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/55"
     },
     {
       "message_id": 56,
@@ -642,13 +681,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/56",
+      "telegram_url": "https://t.me/MaterikAI/56",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/56"
     },
     {
       "message_id": 57,
@@ -657,13 +697,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/57",
+      "telegram_url": "https://t.me/MaterikAI/57",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Ремонт квартир",
       "portfolio_url": "https://materik-ai.ru/portfolio/remont-kvartir/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/57"
     },
     {
       "message_id": 58,
@@ -672,13 +713,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/58",
+      "telegram_url": "https://t.me/MaterikAI/58",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/58"
     },
     {
       "message_id": 59,
@@ -687,13 +729,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/59",
+      "telegram_url": "https://t.me/MaterikAI/59",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/59"
     },
     {
       "message_id": 60,
@@ -702,13 +745,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/60",
+      "telegram_url": "https://t.me/MaterikAI/60",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/60"
     },
     {
       "message_id": 61,
@@ -717,13 +761,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/61",
+      "telegram_url": "https://t.me/MaterikAI/61",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/61"
     },
     {
       "message_id": 62,
@@ -732,13 +777,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/62",
+      "telegram_url": "https://t.me/MaterikAI/62",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/62"
     },
     {
       "message_id": 63,
@@ -747,13 +793,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/63",
+      "telegram_url": "https://t.me/MaterikAI/63",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/63"
     },
     {
       "message_id": 64,
@@ -762,13 +809,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/64",
+      "telegram_url": "https://t.me/MaterikAI/64",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/64"
     },
     {
       "message_id": 65,
@@ -777,13 +825,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/65",
+      "telegram_url": "https://t.me/MaterikAI/65",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/65"
     },
     {
       "message_id": 66,
@@ -792,13 +841,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/66",
+      "telegram_url": "https://t.me/MaterikAI/66",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Создание рекламных объявлений",
       "portfolio_url": "https://materik-ai.ru/portfolio/sozdanie-reklamnyy-ob-yavleniy/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/66"
     },
     {
       "message_id": 67,
@@ -807,13 +857,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/67",
+      "telegram_url": "https://t.me/MaterikAI/67",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Дизайн витаминов",
       "portfolio_url": "https://materik-ai.ru/portfolio/dizayn-vitaminov/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/67"
     },
     {
       "message_id": 68,
@@ -822,13 +873,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/68",
+      "telegram_url": "https://t.me/MaterikAI/68",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Дизайн витаминов",
       "portfolio_url": "https://materik-ai.ru/portfolio/dizayn-vitaminov/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/68"
     },
     {
       "message_id": 69,
@@ -837,13 +889,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/69",
+      "telegram_url": "https://t.me/MaterikAI/69",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Дизайн витаминов",
       "portfolio_url": "https://materik-ai.ru/portfolio/dizayn-vitaminov/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/69"
     },
     {
       "message_id": 70,
@@ -852,13 +905,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/70",
+      "telegram_url": "https://t.me/MaterikAI/70",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Дизайн витаминов",
       "portfolio_url": "https://materik-ai.ru/portfolio/dizayn-vitaminov/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/70"
     },
     {
       "message_id": 71,
@@ -867,13 +921,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/71",
+      "telegram_url": "https://t.me/MaterikAI/71",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Дизайн витаминов",
       "portfolio_url": "https://materik-ai.ru/portfolio/dizayn-vitaminov/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/71"
     },
     {
       "message_id": 72,
@@ -882,13 +937,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/72",
+      "telegram_url": "https://t.me/MaterikAI/72",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Худи",
       "portfolio_url": "https://materik-ai.ru/portfolio/hudi/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/72"
     },
     {
       "message_id": 73,
@@ -897,13 +953,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/73",
+      "telegram_url": "https://t.me/MaterikAI/73",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Худи",
       "portfolio_url": "https://materik-ai.ru/portfolio/hudi/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/73"
     },
     {
       "message_id": 74,
@@ -912,13 +969,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/74",
+      "telegram_url": "https://t.me/MaterikAI/74",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Худи",
       "portfolio_url": "https://materik-ai.ru/portfolio/hudi/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/74"
     },
     {
       "message_id": 75,
@@ -927,13 +985,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/39/75",
+      "telegram_url": "https://t.me/MaterikAI/75",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Худи",
       "portfolio_url": "https://materik-ai.ru/portfolio/hudi/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/75"
     },
     {
       "message_id": 76,
@@ -942,13 +1001,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 16,
-      "telegram_url": "https://t.me/MaterikAI/39/76",
+      "telegram_url": "https://t.me/MaterikAI/76",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Жемчужный эффект",
       "portfolio_url": "https://materik-ai.ru/portfolio/pearl-effect/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/76"
     },
     {
       "message_id": 77,
@@ -957,13 +1017,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 12,
-      "telegram_url": "https://t.me/MaterikAI/39/77",
+      "telegram_url": "https://t.me/MaterikAI/77",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Наушники — средство от понедельников",
       "portfolio_url": "https://materik-ai.ru/portfolio/headphones/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/77"
     },
     {
       "message_id": 78,
@@ -972,13 +1033,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 8,
-      "telegram_url": "https://t.me/MaterikAI/39/78",
+      "telegram_url": "https://t.me/MaterikAI/78",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Самурайский компас",
       "portfolio_url": "https://materik-ai.ru/portfolio/samurai-compass/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/78"
     },
     {
       "message_id": 79,
@@ -987,13 +1049,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 11,
-      "telegram_url": "https://t.me/MaterikAI/39/79",
+      "telegram_url": "https://t.me/MaterikAI/79",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сумка-убежище",
       "portfolio_url": "https://materik-ai.ru/portfolio/sumka-ubezhische/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/79"
     },
     {
       "message_id": 80,
@@ -1002,13 +1065,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 12,
-      "telegram_url": "https://t.me/MaterikAI/39/80",
+      "telegram_url": "https://t.me/MaterikAI/80",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сумка-убежище",
       "portfolio_url": "https://materik-ai.ru/portfolio/sumka-ubezhische/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/80"
     },
     {
       "message_id": 82,
@@ -1017,13 +1081,14 @@
       "topic": "Серийный (сериальный) контент",
       "media_type": "video",
       "duration_seconds": 14,
-      "telegram_url": "https://t.me/MaterikAI/81/82",
+      "telegram_url": "https://t.me/MaterikAI/82",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Котамбия Пикчерс — Докторскую жевало серия 1",
       "portfolio_url": "https://materik-ai.ru/portfolio/kotambiya-pikchers-doktorskuyu-zhevalo-seriya-1/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/81/82"
     },
     {
       "message_id": 83,
@@ -1032,13 +1097,14 @@
       "topic": "Серийный (сериальный) контент",
       "media_type": "video",
       "duration_seconds": 37,
-      "telegram_url": "https://t.me/MaterikAI/81/83",
+      "telegram_url": "https://t.me/MaterikAI/83",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Собачья спецслужба",
       "portfolio_url": "https://materik-ai.ru/portfolio/dog-special-service/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/81/83"
     },
     {
       "message_id": 84,
@@ -1047,13 +1113,14 @@
       "topic": "Серийный (сериальный) контент",
       "media_type": "video",
       "duration_seconds": 49,
-      "telegram_url": "https://t.me/MaterikAI/81/84",
+      "telegram_url": "https://t.me/MaterikAI/84",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Вселенная Пухососа",
       "portfolio_url": "https://materik-ai.ru/portfolio/puhosos/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/81/84"
     },
     {
       "message_id": 85,
@@ -1062,13 +1129,14 @@
       "topic": "Серийный (сериальный) контент",
       "media_type": "video",
       "duration_seconds": 55,
-      "telegram_url": "https://t.me/MaterikAI/81/85",
+      "telegram_url": "https://t.me/MaterikAI/85",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Вселенная Пухососа",
       "portfolio_url": "https://materik-ai.ru/portfolio/puhosos/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/81/85"
     },
     {
       "message_id": 87,
@@ -1077,13 +1145,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 55,
-      "telegram_url": "https://t.me/MaterikAI/86/87",
+      "telegram_url": "https://t.me/MaterikAI/87",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "ReAbility история Юрия Кичатова",
       "portfolio_url": "https://materik-ai.ru/portfolio/reability-istoriya-yuriya-kichatova/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/87"
     },
     {
       "message_id": 88,
@@ -1092,13 +1161,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 21,
-      "telegram_url": "https://t.me/MaterikAI/86/88",
+      "telegram_url": "https://t.me/MaterikAI/88",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Рекламный разговорный рилс",
       "portfolio_url": "https://materik-ai.ru/portfolio/reklamnyy-razgovornyy-rils/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/88"
     },
     {
       "message_id": 89,
@@ -1107,13 +1177,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 21,
-      "telegram_url": "https://t.me/MaterikAI/86/89",
+      "telegram_url": "https://t.me/MaterikAI/89",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Экспертный разговорный рилс",
       "portfolio_url": "https://materik-ai.ru/portfolio/ekspertnyy-razgovornyy-rils/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/89"
     },
     {
       "message_id": 90,
@@ -1122,13 +1193,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 52,
-      "telegram_url": "https://t.me/MaterikAI/86/90",
+      "telegram_url": "https://t.me/MaterikAI/90",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Монтаж Reels для медицинской клиники",
       "portfolio_url": "https://materik-ai.ru/portfolio/montazh-reels-dlya-medicinskoy-kliniki/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/90"
     },
     {
       "message_id": 91,
@@ -1137,13 +1209,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 48,
-      "telegram_url": "https://t.me/MaterikAI/86/91",
+      "telegram_url": "https://t.me/MaterikAI/91",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Монтаж Reels для медицинской клиники",
       "portfolio_url": "https://materik-ai.ru/portfolio/montazh-reels-dlya-medicinskoy-kliniki/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/91"
     },
     {
       "message_id": 92,
@@ -1152,13 +1225,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 24,
-      "telegram_url": "https://t.me/MaterikAI/86/92",
+      "telegram_url": "https://t.me/MaterikAI/92",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Монтаж новостного Reels — «Новости на бегу»",
       "portfolio_url": "https://materik-ai.ru/portfolio/montazh-novostnogo-reels-novosti-na-begu/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/92"
     },
     {
       "message_id": 93,
@@ -1167,13 +1241,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 9,
-      "telegram_url": "https://t.me/MaterikAI/86/93",
+      "telegram_url": "https://t.me/MaterikAI/93",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Как усилить экспертный Reels с помощью AI",
       "portfolio_url": "https://materik-ai.ru/portfolio/kak-usilit-ekspertnyy-reels-s-pomosch-yu-ai/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/93"
     },
     {
       "message_id": 94,
@@ -1182,13 +1257,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 6,
-      "telegram_url": "https://t.me/MaterikAI/86/94",
+      "telegram_url": "https://t.me/MaterikAI/94",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Как усилить экспертный Reels с помощью AI",
       "portfolio_url": "https://materik-ai.ru/portfolio/kak-usilit-ekspertnyy-reels-s-pomosch-yu-ai/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/94"
     },
     {
       "message_id": 95,
@@ -1197,13 +1273,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 16,
-      "telegram_url": "https://t.me/MaterikAI/86/95",
+      "telegram_url": "https://t.me/MaterikAI/95",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Психология отношений мужчины и женщины",
       "portfolio_url": "https://materik-ai.ru/portfolio/psihologiya-otnosheniy-muzhchiny-i-zhenschiny/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/95"
     },
     {
       "message_id": 96,
@@ -1212,13 +1289,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/86/96",
+      "telegram_url": "https://t.me/MaterikAI/96",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "День сурка — психология и саморазвитие",
       "portfolio_url": "https://materik-ai.ru/portfolio/groundhog-day/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/96"
     },
     {
       "message_id": 97,
@@ -1227,13 +1305,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 5,
-      "telegram_url": "https://t.me/MaterikAI/86/97",
+      "telegram_url": "https://t.me/MaterikAI/97",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "День сурка — психология и саморазвитие",
       "portfolio_url": "https://materik-ai.ru/portfolio/groundhog-day/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/97"
     },
     {
       "message_id": 98,
@@ -1242,13 +1321,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 27,
-      "telegram_url": "https://t.me/MaterikAI/86/98",
+      "telegram_url": "https://t.me/MaterikAI/98",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Обмен беременностью — реклама психолога",
       "portfolio_url": "https://materik-ai.ru/portfolio/pregnancy-exchange/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/98"
     },
     {
       "message_id": 100,
@@ -1257,13 +1337,14 @@
       "topic": "Боты и автоматизация",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/99/100",
+      "telegram_url": "https://t.me/MaterikAI/100",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Демо-бот для продажи недвижимости",
       "portfolio_url": "https://materik-ai.ru/portfolio/demo-bot-dlya-prodazhi-nedvizhimosti/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/99/100"
     },
     {
       "message_id": 105,
@@ -1272,13 +1353,14 @@
       "topic": "Боты и автоматизация",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/99/105",
+      "telegram_url": "https://t.me/MaterikAI/105",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "АгроКонсультант AI",
       "portfolio_url": "https://materik-ai.ru/portfolio/agrokonsul-tant-ai/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/99/105"
     },
     {
       "message_id": 106,
@@ -1287,9 +1369,9 @@
       "topic": "Боты и автоматизация",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/99/106",
+      "telegram_url": "https://t.me/MaterikAI/106",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "portfolio_title": "Действующий демобот по подбору напитков",
@@ -1298,7 +1380,8 @@
       "exclude_from_replies": false,
       "website_status": "needs_adding",
       "portfolio_url": null,
-      "mapping_note": "User confirms active demo bot, not yet published on site; add to website Automation section after collecting demo details."
+      "mapping_note": "User confirms active demo bot, not yet published on site; add to website Automation section after collecting demo details.",
+      "telegram_topic_url": "https://t.me/MaterikAI/99/106"
     },
     {
       "message_id": 107,
@@ -1307,9 +1390,9 @@
       "topic": "Боты и автоматизация",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/99/107",
+      "telegram_url": "https://t.me/MaterikAI/107",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "portfolio_title": "Демобот клиники пластической медицины",
@@ -1321,7 +1404,8 @@
       "mapping_note": "User confirms bot also runs on VK as same solution (message 108). Website should show Telegram/VK implementations of one medical clinic bot.",
       "related_message_ids": [
         108
-      ]
+      ],
+      "telegram_topic_url": "https://t.me/MaterikAI/99/107"
     },
     {
       "message_id": 108,
@@ -1330,9 +1414,9 @@
       "topic": "Боты и автоматизация",
       "media_type": "photo",
       "duration_seconds": null,
-      "telegram_url": "https://t.me/MaterikAI/99/108",
+      "telegram_url": "https://t.me/MaterikAI/108",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "mapping_status": "identified_standalone",
       "portfolio_title": "Демобот медицинской клиники — версия VK",
@@ -1344,7 +1428,8 @@
       "mapping_note": "User confirms this is the same medical clinic demo bot as message 107, implemented on VK platform. Treat as one underlying project with two platform implementations, not two unrelated bots.",
       "related_message_ids": [
         107
-      ]
+      ],
+      "telegram_topic_url": "https://t.me/MaterikAI/99/108"
     },
     {
       "message_id": 109,
@@ -1353,13 +1438,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 8,
-      "telegram_url": "https://t.me/MaterikAI/12/109",
+      "telegram_url": "https://t.me/MaterikAI/109",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Кот и храп",
       "portfolio_url": "https://materik-ai.ru/portfolio/cat-snore/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/109"
     },
     {
       "message_id": 110,
@@ -1368,13 +1454,15 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 29,
-      "telegram_url": "https://t.me/MaterikAI/39/110",
-      "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "telegram_url": "https://t.me/MaterikAI/110",
+      "link_verified": true,
+      "link_status": "confirmed_opened_from_second_telegram_account_by_user",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Трейлер кофе NZT",
       "portfolio_url": "https://materik-ai.ru/portfolio/nzt/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/110",
+      "link_verification_note": "User verified direct short link opens the video from a second Telegram account."
     },
     {
       "message_id": 116,
@@ -1383,13 +1471,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 10,
-      "telegram_url": "https://t.me/MaterikAI/12/116",
+      "telegram_url": "https://t.me/MaterikAI/116",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Не заставляй Чихуашку бегать",
       "portfolio_url": "https://materik-ai.ru/portfolio/ne-zastavlyay-chihuashku-begat/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/116"
     },
     {
       "message_id": 117,
@@ -1398,13 +1487,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/39/117",
+      "telegram_url": "https://t.me/MaterikAI/117",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Реклама Покеррума",
       "portfolio_url": "https://materik-ai.ru/portfolio/reklama-pokerruma/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/117"
     },
     {
       "message_id": 118,
@@ -1413,13 +1503,14 @@
       "topic": "AI видео",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/12/118",
+      "telegram_url": "https://t.me/MaterikAI/118",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сальто на грузовике",
       "portfolio_url": "https://materik-ai.ru/portfolio/sal-to-na-gruzovike/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/12/118"
     },
     {
       "message_id": 120,
@@ -1428,9 +1519,9 @@
       "topic": null,
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": null,
+      "telegram_url": "https://t.me/MaterikAI/120",
       "link_verified": false,
-      "link_status": "topic_id_missing",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Тактическая одежда",
       "portfolio_url": "https://materik-ai.ru/portfolio/takticheskaya-odezhda/",
@@ -1443,13 +1534,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/39/121",
+      "telegram_url": "https://t.me/MaterikAI/121",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Тактическая одежда",
       "portfolio_url": "https://materik-ai.ru/portfolio/takticheskaya-odezhda/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/121"
     },
     {
       "message_id": 122,
@@ -1458,13 +1550,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/39/122",
+      "telegram_url": "https://t.me/MaterikAI/122",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Мульт реклама FitSmile",
       "portfolio_url": "https://materik-ai.ru/portfolio/mul-t-reklama-fitsmile/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/122"
     },
     {
       "message_id": 123,
@@ -1473,13 +1566,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 56,
-      "telegram_url": "https://t.me/MaterikAI/86/123",
+      "telegram_url": "https://t.me/MaterikAI/123",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Как инвестируют богатые и бедные",
       "portfolio_url": "https://materik-ai.ru/portfolio/kak-investiruyut-bogatye-i-bednye/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/123"
     },
     {
       "message_id": 124,
@@ -1488,13 +1582,14 @@
       "topic": "Экспертные видео и блоги",
       "media_type": "video",
       "duration_seconds": 11,
-      "telegram_url": "https://t.me/MaterikAI/86/124",
+      "telegram_url": "https://t.me/MaterikAI/124",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Поиск блогеров для клиники",
       "portfolio_url": "https://materik-ai.ru/portfolio/poisk-blogerov-dlya-kliniki/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/86/124"
     },
     {
       "message_id": 125,
@@ -1503,13 +1598,14 @@
       "topic": "Виртуальные персонажи",
       "media_type": "video",
       "duration_seconds": 6,
-      "telegram_url": "https://t.me/MaterikAI/30/125",
+      "telegram_url": "https://t.me/MaterikAI/125",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Реалистичный AI-аватар в машине",
       "portfolio_url": "https://materik-ai.ru/portfolio/realistichnyy-ai-avatar-v-mashine/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/30/125"
     },
     {
       "message_id": 126,
@@ -1518,13 +1614,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 14,
-      "telegram_url": "https://t.me/MaterikAI/39/126",
+      "telegram_url": "https://t.me/MaterikAI/126",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Бесплатный VPN против платного",
       "portfolio_url": "https://materik-ai.ru/portfolio/besplatnyy-vpn-protiv-platnogo/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/126"
     },
     {
       "message_id": 127,
@@ -1533,13 +1630,14 @@
       "topic": "Виртуальные персонажи",
       "media_type": "video",
       "duration_seconds": 9,
-      "telegram_url": "https://t.me/MaterikAI/30/127",
+      "telegram_url": "https://t.me/MaterikAI/127",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "AI-аватар в движении",
       "portfolio_url": "https://materik-ai.ru/portfolio/ai-avatar-v-dvizhenii/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/30/127"
     },
     {
       "message_id": 128,
@@ -1548,13 +1646,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 28,
-      "telegram_url": "https://t.me/MaterikAI/32/128",
+      "telegram_url": "https://t.me/MaterikAI/128",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Курьер — короткая  мульт AI-история",
       "portfolio_url": "https://materik-ai.ru/portfolio/kur-er-korotkaya-mul-t-ai-istoriya/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/128"
     },
     {
       "message_id": 129,
@@ -1563,13 +1662,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/39/129",
+      "telegram_url": "https://t.me/MaterikAI/129",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "AI-реклама кроссовок в fashion-стиле",
       "portfolio_url": "https://materik-ai.ru/portfolio/ai-reklama-krossovok-v-fashion-stile/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/129"
     },
     {
       "message_id": 130,
@@ -1578,13 +1678,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/39/130",
+      "telegram_url": "https://t.me/MaterikAI/130",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "AI-реклама кроссовок в fashion-стиле",
       "portfolio_url": "https://materik-ai.ru/portfolio/ai-reklama-krossovok-v-fashion-stile/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/130"
     },
     {
       "message_id": 131,
@@ -1593,13 +1694,14 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/32/131",
+      "telegram_url": "https://t.me/MaterikAI/131",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Девочка и Горыныч",
       "portfolio_url": "https://materik-ai.ru/portfolio/devochka-i-gorynych/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/131"
     },
     {
       "message_id": 132,
@@ -1608,13 +1710,14 @@
       "topic": "Виртуальные персонажи",
       "media_type": "video",
       "duration_seconds": 15,
-      "telegram_url": "https://t.me/MaterikAI/30/132",
+      "telegram_url": "https://t.me/MaterikAI/132",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Бизнес или найм? — виртуальный персонаж",
       "portfolio_url": "https://materik-ai.ru/portfolio/biznes-ili-naym-virtual-nyy-personazh/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/30/132"
     },
     {
       "message_id": 133,
@@ -1623,13 +1726,14 @@
       "topic": "Реклама и карточки товара",
       "media_type": "video",
       "duration_seconds": 42,
-      "telegram_url": "https://t.me/MaterikAI/39/133",
+      "telegram_url": "https://t.me/MaterikAI/133",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "ChatChat— выбери персонажа, создай историю",
       "portfolio_url": "https://materik-ai.ru/portfolio/chachat-vyberi-personazha-sozday-istoriyu/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/39/133"
     },
     {
       "message_id": 134,
@@ -1638,9 +1742,9 @@
       "topic": null,
       "media_type": "video",
       "duration_seconds": 42,
-      "telegram_url": null,
+      "telegram_url": "https://t.me/MaterikAI/134",
       "link_verified": false,
-      "link_status": "topic_id_missing",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "ChatChat— выбери персонажа, создай историю",
       "portfolio_url": "https://materik-ai.ru/portfolio/chachat-vyberi-personazha-sozday-istoriyu/",
@@ -1653,14 +1757,16 @@
       "topic": "AI-мультфильмы и фильмы на заказ",
       "media_type": "video",
       "duration_seconds": 37,
-      "telegram_url": "https://t.me/MaterikAI/137/138",
-      "link_verified": true,
-      "link_status": "confirmed_opened_from_second_telegram_account_by_user",
+      "telegram_url": "https://t.me/MaterikAI/138",
+      "link_verified": false,
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сотрудник года",
       "portfolio_url": "https://materik-ai.ru/portfolio/sotrudnik-goda/",
       "mapping_status": "matched_by_description",
-      "link_verification_note": "User confirmed the video opens from another Telegram account on 2026-12-02."
+      "link_verification_note": "User confirmed the video opens from another Telegram account on 2026-12-02.",
+      "telegram_topic_url": "https://t.me/MaterikAI/137/138",
+      "telegram_topic_link_verified": true
     },
     {
       "message_id": 139,
@@ -1669,9 +1775,9 @@
       "topic": null,
       "media_type": "video",
       "duration_seconds": 37,
-      "telegram_url": null,
+      "telegram_url": "https://t.me/MaterikAI/139",
       "link_verified": false,
-      "link_status": "topic_id_missing",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сотрудник года",
       "portfolio_url": "https://materik-ai.ru/portfolio/sotrudnik-goda/",
@@ -1684,18 +1790,21 @@
       "topic": "Мультфильмы и кинематографичные истории",
       "media_type": "video",
       "duration_seconds": 37,
-      "telegram_url": "https://t.me/MaterikAI/32/140",
+      "telegram_url": "https://t.me/MaterikAI/140",
       "link_verified": false,
-      "link_status": "generated_from_confirmed_pattern",
+      "link_status": "generated_short_link_not_individually_verified",
       "source": "Telegram Desktop export 2026-12-02",
       "portfolio_title": "Сотрудник года",
       "portfolio_url": "https://materik-ai.ru/portfolio/sotrudnik-goda/",
-      "mapping_status": "matched_by_description"
+      "mapping_status": "matched_by_description",
+      "telegram_topic_url": "https://t.me/MaterikAI/32/140"
     }
   ],
   "telegram_group_name": "MATERIK — Портфолио",
   "telegram_group_numeric_id": 4459302045,
   "possible_username": "OlegMaterik_content",
   "possible_username_verified": true,
-  "link_pattern": "https://t.me/MaterikAI/{topic_id}/{message_id}"
+  "link_pattern": "https://t.me/MaterikAI/{topic_id}/{message_id}",
+  "preferred_link_pattern": "https://t.me/MaterikAI/{message_id}",
+  "preferred_link_note": "User confirmed shortened link /110 opens target video from second account. Other short links constructed from message IDs and not individually verified."
 }
